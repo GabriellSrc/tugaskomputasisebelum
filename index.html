@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel</title>
+  <meta name="description" content="Portofolio mahasiswa Informatika: pengolahan citra, machine learning, dan pengembangan aplikasi mobile.">
+
+  <!-- Menandai bahwa JavaScript aktif, supaya animasi hanya berjalan jika JS tersedia -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#karya">Langsung ke karya</a>
+
+  <header class="site-header" id="header">
+    <a class="brand" href="#top">Gabriel Hasudungan Panjaitan</a>
+    <nav aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#keterampilan">Keterampilan</a></li>
+        <li><a href="#karya">Karya</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="blob blob-a" aria-hidden="true"></div>
+      <div class="blob blob-b" aria-hidden="true"></div>
+
+      <div class="hero-text">
+        <p class="hello">Portofolio mahasiswa</p>
+        <h1>Halo, saya Gabriel.</h1>
+        <p class="role">Saya <span class="typed" id="typed">mahasiswa Informatika</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero-sub">
+          Saya belajar membuat komputer bisa melihat dan mengenali, mulai dari
+          ekspresi wajah sampai tepi sebuah gambar. Di sini saya mengumpulkan
+          proyek yang sudah saya kerjakan.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#karya">Lihat karya</a>
+          <a class="btn btn-ghost" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+
+      <!-- SLOT FOTO PROFIL: simpan fotomu di assets/foto-profil.jpg -->
+      <div class="hero-visual">
+        <div class="frame">
+          <span class="corner c-tl"></span>
+          <span class="corner c-tr"></span>
+          <span class="corner c-bl"></span>
+          <span class="corner c-br"></span>
+
+          <div class="photo-slot">
+            <div class="slot-hint">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="8" r="4"></circle>
+                <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path>
+              </svg>
+              <span></span>
+              <code></code>
+            </div>
+            <img src="assets/foto-profil.jpg" alt="Foto Gabriel" onerror="this.hidden = true">
+          </div>
+
+          <span class="scan" aria-hidden="true"></span>
+          <span class="detect-label">mahasiswa <b id="skor">0.00</b></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TENTANG ===== -->
+    <section id="tentang" class="section">
+      <h2 class="reveal">Tentang saya</h2>
+      <div class="about-grid">
+        <p class="reveal" style="--d:80ms">
+          Saya adalah mahasiswa informatika dari kampus Satya Terra Bhinneka.
+          Saya sangat tertarik di dunia program dan desain ui/ux.
+
+        </p>
+        <p class="reveal" style="--d:160ms">
+          Saat ini saya terus berlatih lewat tugas praktikum dan proyek kecil.
+          Dan terus mengasah kemampuan saya di bagian pemprograman
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== KETERAMPILAN ===== -->
+    <section id="keterampilan" class="section">
+      <h2 class="reveal">Keterampilan</h2>
+      <div class="skills">
+
+        <div class="skill-group reveal" style="--d:0ms">
+          <h3>Machine learning dan citra</h3>
+          <ul>
+            <!-- Ubah angka --lv sesuai kemampuanmu (0 sampai 100) -->
+            <li><span>Python</span><div class="bar"><i style="--lv:75%"></i></div></li>
+            <li><span>Deteksi emosi wajah</span><div class="bar"><i style="--lv:70%"></i></div></li>
+            <li><span>Deteksi tepi</span><div class="bar"><i style="--lv:80%"></i></div></li>
+            <li><span>Transformasi DCT</span><div class="bar"><i style="--lv:60%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" style="--d:100ms">
+          <h3>Web</h3>
+          <ul>
+            <li><span>HTML</span><div class="bar"><i style="--lv:85%"></i></div></li>
+            <li><span>CSS</span><div class="bar"><i style="--lv:75%"></i></div></li>
+            <li><span>JavaScript</span><div class="bar"><i style="--lv:70%"></i></div></li>
+            <li><span>Git dan GitHub</span><div class="bar"><i style="--lv:65%"></i></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" style="--d:200ms">
+          <h3>Mobile</h3>
+          <ul>
+            <li><span>Flutter dan Dart</span><div class="bar"><i style="--lv:75%"></i></div></li>
+            <li><span>Navigasi antarhalaman</span><div class="bar"><i style="--lv:80%"></i></div></li>
+            <li><span>Provider</span><div class="bar"><i style="--lv:65%"></i></div></li>
+            <li><span>Form dan input</span><div class="bar"><i style="--lv:75%"></i></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== KARYA ===== -->
+    <section id="karya" class="section">
+      <h2 class="reveal">Karya</h2>
+
+      <div class="filter reveal" role="group" aria-label="Filter karya berdasarkan jenis">
+        <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">Semua</button>
+        <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">Machine learning</button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+      </div>
+
+      <p id="hasil-filter" class="filter-info" role="status" aria-live="polite">Menampilkan 5 karya</p>
+
+      <div class="projects">
+
+        <!-- Setiap karya punya slot foto: assets/proyek-1.jpg sampai proyek-5.jpg -->
+        <article class="project reveal" data-kategori="ml" style="--d:0ms">
+          <div class="thumb">
+            <div class="slot-hint"><span>Pasang foto proyek</span><code>assets/proyek-1.jpg</code></div>
+            <img src="assets/proyek-1.jpg" alt="Tampilan deteksi emosi wajah real-time" loading="lazy" onerror="this.hidden = true">
+          </div>
+          <div class="card-body">
+            <span class="tag tag-ml">Machine learning</span>
+            <h3>Deteksi emosi wajah real-time</h3>
+            <p>Sistem yang membaca ekspresi wajah dari kamera dan menampilkan emosi yang terdeteksi secara langsung.</p>
+            <p class="tech">Python, OpenCV</p>
+          </div>
+        </article>
+
+        <article class="project reveal" data-kategori="ml" style="--d:100ms">
+          <div class="thumb">
+            <div class="slot-hint"><span>Pasang foto proyek</span><code>assets/proyek-2.jpg</code></div>
+            <img src="assets/proyek-2.jpg" alt="Tampilan deteksi emosi dari postur tubuh" loading="lazy" onerror="this.hidden = true">
+          </div>
+          <div class="card-body">
+            <span class="tag tag-ml">Machine learning</span>
+            <h3>Deteksi emosi dari postur tubuh</h3>
+            <p>Notebook yang mengklasifikasikan emosi berdasarkan posisi titik tubuh, sebagai pembanding pendekatan berbasis wajah.</p>
+            <p class="tech">Python, Jupyter Notebook</p>
+          </div>
+        </article>
+
+        <article class="project reveal" data-kategori="web" style="--d:200ms">
+          <div class="thumb">
+            <div class="slot-hint"><span>Pasang foto proyek</span><code>assets/proyek-3.jpg</code></div>
+            <img src="assets/proyek-3.jpg" alt="Tampilan web deteksi tepi" loading="lazy" onerror="this.hidden = true">
+          </div>
+          <div class="card-body">
+            <span class="tag tag-web">Web</span>
+            <h3>Web deteksi tepi</h3>
+            <p>Halaman web yang menerapkan operator Sobel, Prewitt, dan Roberts pada gambar, lalu menampilkan hasilnya berdampingan.</p>
+            <p class="tech">HTML, JavaScript</p>
+          </div>
+        </article>
+
+        <article class="project reveal" data-kategori="mobile" style="--d:0ms">
+          <div class="thumb">
+            <div class="slot-hint"><span>Pasang foto proyek</span><code>assets/proyek-4.jpg</code></div>
+            <img src="assets/proyek-4.jpg" alt="Tampilan aplikasi galeri foto" loading="lazy" onerror="this.hidden = true">
+          </div>
+          <div class="card-body">
+            <span class="tag tag-mobile">Mobile</span>
+            <h3>Galeri foto</h3>
+            <p>Aplikasi galeri berbentuk grid. Pengguna bisa menambah foto lewat dialog dan membuka halaman detail setiap foto.</p>
+            <p class="tech">Flutter, Dart</p>
+          </div>
+        </article>
+
+        <article class="project reveal" data-kategori="mobile" style="--d:100ms">
+          <div class="thumb">
+            <div class="slot-hint"><span>Pasang foto proyek</span><code>assets/proyek-5.jpg</code></div>
+            <img src="assets/proyek-5.jpg" alt="Tampilan aplikasi pendaftaran kursus" loading="lazy" onerror="this.hidden = true">
+          </div>
+          <div class="card-body">
+            <span class="tag tag-mobile">Mobile</span>
+            <h3>Pendaftaran kursus pemrograman</h3>
+            <p>Formulir pendaftaran dengan checkbox, radio, chip, dan switch, lalu menampilkan ringkasan data sebelum dikirim.</p>
+            <p class="tech">Flutter, Dart</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p id="kosong" class="empty" hidden>Belum ada karya pada jenis ini.</p>
+    </section>
+
+    <!-- ===== KONTAK ===== -->
+    <section id="kontak" class="section section-last">
+      <div class="contact reveal">
+        <h2>Mari berdiskusi</h2>
+        <p>Terbuka untuk kolaborasi, diskusi, dan masukan untuk proyek saya.</p>
+        <!-- Ganti dengan email dan akun GitHub kamu -->
+        <a class="contact-mail" href="mailto:gabrielhsudngan@gmail.com">gabrielhsudngan@gmail.com</a>
+        <a class="contact-link" href="https://github.com/GabriellSrc" target="_blank" rel="noopener">https://github.com/GabriellSrc</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="tahun">2026</span> Gabriel Hasudungan Panjaitan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
